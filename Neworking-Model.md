@@ -1,0 +1,1 @@
+In our networking model, the Bit Box (aka the ESP8266-12f) will be be the server since it is the device that receives all requests. The device that is making the request (computer, phone, etc.) will be the client.
